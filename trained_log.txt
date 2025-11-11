@@ -1,0 +1,19 @@
+Train N=154017 Val N=66008 pos_weight=1.469 device=cuda
+
+=== Experiment 1 | lr=3.0e-04 batch=128 freeze=False trainable_params=11.18M ===
+[1] ep 01/10 lr=2.93e-04 train_loss=0.3047 val_loss=0.2095 val_auc=0.9736 val_acc=0.9187 best_auc=0.9736 speed=99 samp/s * GPU_mem alloc=570.7MB resv=686.0MB
+[1] ep 02/10 lr=2.71e-04 train_loss=0.2405 val_loss=0.1785 val_auc=0.9834 val_acc=0.9330 best_auc=0.9834 speed=297 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 03/10 lr=2.38e-04 train_loss=0.2149 val_loss=0.1638 val_auc=0.9855 val_acc=0.9368 best_auc=0.9855 speed=297 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 04/10 lr=1.96e-04 train_loss=0.1976 val_loss=0.1771 val_auc=0.9845 val_acc=0.9322 best_auc=0.9855 speed=299 samp/s  GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 05/10 lr=1.50e-04 train_loss=0.1809 val_loss=0.1623 val_auc=0.9877 val_acc=0.9393 best_auc=0.9877 speed=297 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 06/10 lr=1.04e-04 train_loss=0.1621 val_loss=0.1161 val_auc=0.9904 val_acc=0.9584 best_auc=0.9904 speed=135 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 07/10 lr=6.18e-05 train_loss=0.1475 val_loss=0.1204 val_auc=0.9908 val_acc=0.9567 best_auc=0.9908 speed=124 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 08/10 lr=2.86e-05 train_loss=0.1320 val_loss=0.1052 val_auc=0.9926 val_acc=0.9624 best_auc=0.9926 speed=273 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 09/10 lr=7.34e-06 train_loss=0.1217 val_loss=0.1028 val_auc=0.9930 val_acc=0.9634 best_auc=0.9930 speed=223 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+[1] ep 10/10 lr=0.00e+00 train_loss=0.1145 val_loss=0.0991 val_auc=0.9933 val_acc=0.9652 best_auc=0.9933 speed=125 samp/s * GPU_mem alloc=570.4MB resv=1108.0MB
+
+=== Summary (top) ===
+exp 01 | auc=0.9933 | epoch=10 | lr=3.0e-04 | batch=128 | freeze=False | time=141.5m
+
+Final verdict:
+Best config: lr=3.0e-04, batch=128, freeze=False -> AUC=0.9933 (epoch 10)
